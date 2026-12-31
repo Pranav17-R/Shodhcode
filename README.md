@@ -4,6 +4,12 @@
 
 ShodhCode helps competitive programmers save, categorize, and track coding problems from platforms such as LeetCode, Codeforces, and GeeksforGeeks, then understand their topic-wise strengths and weaknesses through analytics and recommendations.
 
+## Demo video
+
+[![Watch the 20-second demo](assets/demo-poster.jpg)](assets/demo.mp4)
+
+▶ [Watch the 20-second demo video](assets/demo.mp4) · Music: Happy Beats / Business Moves by ende.app (CC BY 4.0)
+
 ## Features
 
 - Save problems with platform, topic, difficulty, notes, and tags
